@@ -847,7 +847,7 @@ Print( "Groups 48760467932-48760467954	        have rank 6 and pclass 5\n");
 Print( "Groups 48760467955-49487311927	        have rank 7 and pclass 2 ## Not Available ##\n");
 Print( "Groups 49487311928-49487364283	        have rank 7 and pclass 3\n");
 Print( "Groups 49487364284-49487364310	        have rank 7 and pclass 4\n");
-Print( "Groups 49487364311-49487367243	        have rank 8 and pclass 2\n");
+Print( "Groups 49487364311-49487367243	        have rank 8 and pclass 2 ## Not Available ##\n");
 Print( "Groups 49487367244-49487367275	        have rank 8 and pclass 3\n");
 Print( "Groups 49487367276-49487367288	        have rank 9 and pclass 2 ## Not Available ##\n");
 Print( "Group  49487367289                      has rank 10 and pclass 1\n");
